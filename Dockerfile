@@ -36,5 +36,5 @@ RUN GOOS=$TARGETOS GOARCH=$TARGETARCH go build -trimpath \
         -X github.com/distribution/distribution/v3/version.revision=${REVISION}" \
       -o /registry ./cmd/registry
 
-FROM registry:3.1.1@sha256:325b4b29b041e82803abeb703e201655e4e23ab83264ec1a7c9ddb0a5b14a6e0
+FROM registry:3.1.2@sha256:82f6ff4a7f982960c8aa51617fea3aabc485df6e55cce80d22deb1de36f1bc3c
 COPY --from=build /registry /bin/registry
